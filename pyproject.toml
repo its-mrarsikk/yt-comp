@@ -1,0 +1,18 @@
+[project]
+name = "yt-comp"
+version = "0.1.0"
+description = "A YouTube compilation generator based on words and phrases"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Arsikk", email = "mr.arsikoff@gmail.com" }
+]
+dependencies = [ "click", "requests", "yt-dlp" ]
+license = { file = "LICENSE" }
+
+[project.scripts]
+yt-comp = "yt_comp.cli:main"
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
